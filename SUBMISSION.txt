@@ -1,0 +1,58 @@
+Type to Survive: 8:59 - Modern AI Typing Coach Contest Edition
+
+Core pitch:
+The game does not just call an AI. It measures exactly how you fail at the keystroke level, the model turns that into coaching, and then the game generates a challenge that drills your specific weakness. The AI does something a static game cannot.
+
+Final polish:
+- Modern glass/neon canvas UI with clearer hierarchy, better spacing, sharper buttons, hover states, and more consistent panels.
+- Title, mode select, HUD, AI Coach, heatmap, progress, settings, and result screens now feel like one product.
+- Result screen is grouped into primary actions and utility actions to reduce clutter.
+- Important actions stand out: Play Again, Daily Challenge, Try AI Coach, Nemesis Boss, and Save Result Card.
+
+Gameplay feel:
+- Core gameplay is unchanged.
+- Correct keys now trigger stronger particles, colored screen pulses, richer combo feedback, and procedural melodic layers.
+- Word completion plays a satisfying chord and screen pulse.
+- Wave transitions play a larger musical sting.
+- Wrong keys use a short glitch sound and clear feedback without becoming noisy.
+- Monsters glow and feel more threatening as they approach.
+- Near-death tension adds a red vignette and subtle danger shake.
+
+Daily replay:
+- Daily Challenge uses today's date as a deterministic seed.
+- Everyone gets the same daily words and difficulty on the same day.
+- Daily streak is saved in localStorage.
+- Result screen shows today's challenge completion note.
+- Play Again and Daily Challenge buttons are available from results.
+
+Settings:
+- Sound volume.
+- Music intensity: Calm, Normal, Hype.
+- Screen shake: Off, Low, Normal.
+- Reduced motion toggle.
+- Font size: Normal, Large.
+- Tone preset: Piano, Chiptune, Soft.
+- Reset progress with confirmation.
+- Settings persist in localStorage.
+
+AI Coach:
+- Keystroke analytics records expected key, typed key, previous character, correctness, and latency.
+- Results include weak letters, fastest clean letters, slowest letters, weak bigrams, confusions, and nemesis key.
+- Compact AI value card: Finds weak letters -> Coaches you -> Generates drills -> Tracks progress.
+- Local Coach Demo works offline.
+- OpenAI Coach Active appears when the serverless API returns an OpenAI/AI source.
+- Players do not need their own API key.
+
+Sharing:
+- Copy Result includes mode, score, WPM, accuracy, rank, nemesis key, and link placeholder.
+- Save Result Card downloads a polished PNG social card with title, mode, score, WPM, accuracy, rank, nemesis key, mini heatmap, and "Can you beat my run?"
+
+Safety:
+- OPENAI_API_KEY is only used in Vercel serverless API files.
+- No API key is read by frontend code.
+- No public API key input field.
+- API calls fail gracefully.
+- The game remains playable offline.
+
+Build:
+npm.cmd run build passes.
